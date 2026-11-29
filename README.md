@@ -1,6 +1,6 @@
 # Whisper — Backend API
 
-Real-time personal chat backend built with **FastAPI**, **Async SQLAlchemy 2.0**, **PostgreSQL**, **Alembic**, and **WebSockets**.
+Real-time chat backend built with **FastAPI**, **Async SQLAlchemy 2.0**, **PostgreSQL**, **Alembic**, and **WebSockets**.
 
 ## Tech Stack
 
